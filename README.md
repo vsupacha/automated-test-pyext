@@ -1,0 +1,30 @@
+# automated-test-canext
+
+English draft based on the original automated-test training material and figures.
+
+| Day | Source and changes |
+| --- | --- |
+| 1 | Original ATE overview, LabVIEW recap and myRIO analog loopback, followed by the restored ADS1115 I2C/ADC workshop and original state-machine practice. |
+| 2 | Original DUT measurement, CompactDAQ, VISA and PicoScope chapters. The existing PyVISA demo is moved to Day 4. |
+| 3 | Original TestStand overview, workflow and practice, in their original order. |
+| 4 | Original PyVISA demo plus the automotive/CAN portion of CAN_bus_workshop/Training/05_automotive_network.md, with its figures. |
+
+Thai source text is translated into English. Original code examples, numeric values, formulas, illustrations and existing English text are retained in the reused chapters. Text embedded in figures is unchanged. The original Day 1 ADS1115 workshop and figures are restored, with Thai text translated into English and 3.3 V supply/logic wiring specified. The NUCLEO thermal-controller slides are archived under training_materials/backup/NUCLEO_thermal_20261104; the earlier RC exercise remains under training_materials/backup/RC_filter_20261104. No NUCLEO PWM/UART firmware is required for Day 1. The state-machine template is shown in the original slide image; this documentation update does not create a new VI.
+
+## Local preview
+
+From this repository:
+
+```powershell
+./tools/render-local.ps1
+python -m http.server 8767 --bind 127.0.0.1
+```
+
+Open http://localhost:8767/training_materials/Day_01_content.html (Days 02–04 use the same naming pattern). Rendered HTML and support folders are ignored by Git. The render script uses a temporary Quarto cache.
+
+## Sources
+
+- automated-test/training_materials: original Markdown, Quarto decks and figures.
+- CAN_bus_workshop/Training/05_automotive_network.md: from Automotive network through Q&A. Figure files are copied to training_materials/figs/can with their original names.
+- Original citations remain in the slides.
+- workshop/CANbus and firmware are outside this curriculum reset and remain unchanged by this work.
